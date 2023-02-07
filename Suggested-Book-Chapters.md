@@ -1,5 +1,5 @@
 ## CHAPTERS OUTLINE. 
-### Foreword by Hon Kingsley Kimibradigha Kuku, PhD 
+### Foreword
 ### Preface. 
 ### Acknowledgement. 
 ### Introduction. 
